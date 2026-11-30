@@ -1,0 +1,21 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Kick A Lucky Block Fully Scripted @xazdevs.rbxl",
+  "revision": "sha256:c24686b02e014ebce6df30e58e126e239cb84b49b4a79c3e081102ddbcb6f879",
+  "files": {
+    "Kick A Lucky Block.rbxl": "c24686b02e014ebce6df30e58e126e239cb84b49b4a79c3e081102ddbcb6f879"
+  },
+  "size_bytes": 884270,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Kick A Lucky Block Fully Scripted @xazdevs.rbxl",
+  "original_display_title": "Kick A Lucky Block Fully Scripted @xazdevs"
+}

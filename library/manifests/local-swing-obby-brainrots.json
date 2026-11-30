@@ -1,0 +1,21 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Swing Obby For Brainots @xazdevs.rbxl",
+  "revision": "sha256:e1d46dc2b680d24dd6c3f334fe658d7b05d1de0dd5db0b6fd9967007cb164825",
+  "files": {
+    "Swing Obby For Brainrots.rbxl": "e1d46dc2b680d24dd6c3f334fe658d7b05d1de0dd5db0b6fd9967007cb164825"
+  },
+  "size_bytes": 572108,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Swing Obby For Brainots @xazdevs.rbxl",
+  "original_display_title": "Swing Obby For Brainots @xazdevs"
+}

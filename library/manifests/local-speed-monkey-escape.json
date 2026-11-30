@@ -1,0 +1,19 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "+1 speed monkey escape fully.rbxl",
+  "revision": "sha256:930f63d7572e9e53bad6803ceafe171194e50059fde1aa25bbe0e638f1da0157",
+  "files": {
+    "+1 Speed Monkey Escape.rbxl": "930f63d7572e9e53bad6803ceafe171194e50059fde1aa25bbe0e638f1da0157"
+  },
+  "size_bytes": 3841805,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [],
+  "original_uploaded_filename": "+1 speed monkey escape fully.rbxl",
+  "original_display_title": "+1 speed monkey escape fully"
+}

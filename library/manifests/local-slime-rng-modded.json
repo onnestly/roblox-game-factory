@@ -1,0 +1,22 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Slime RNG Modded @xazdevs.rbxl",
+  "revision": "sha256:d49d544c2eba0797e3bb1de4ef37cf9ef5d4a9badfa6b5e749cd337ee68408a4",
+  "files": {
+    "Slime RNG Modded.rbxl": "d49d544c2eba0797e3bb1de4ef37cf9ef5d4a9badfa6b5e749cd337ee68408a4"
+  },
+  "size_bytes": 578764,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified",
+    "modified_source_label"
+  ],
+  "original_uploaded_filename": "Slime RNG Modded @xazdevs.rbxl",
+  "original_display_title": "Slime RNG Modded @xazdevs"
+}

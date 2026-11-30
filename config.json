@@ -1,0 +1,62 @@
+{
+  "owner": {
+    "type": "group_or_user",
+    "id": null
+  },
+  "approved_universe_ids": [],
+  "release_mode": "local",
+  "public_release_authorized": false,
+  "max_games_per_batch": 3,
+  "max_public_releases_per_day": 1,
+  "max_robux_spend_per_run": 0,
+  "max_robux_spend_per_batch": 0,
+  "allow_ads": false,
+  "allow_paid_random_items": false,
+  "allow_create_products": false,
+  "allow_create_experiences": false,
+  "target_audience": "verify_before_release",
+  "language": "en-US",
+  "theme_preferences": [
+    "cute animals",
+    "cat-themed characters",
+    "furry fantasy",
+    "anime-inspired original characters",
+    "absurd incremental"
+  ],
+  "trend_scan_time_limit_minutes": 10,
+  "trend_max_age_days": 7,
+  "max_fix_attempts": 3,
+  "suggested_prices_robux": {
+    "small_cosmetic_pass": 49,
+    "convenience_pass": 99,
+    "small_currency_pack": 29
+  },
+  "require_asset_rights_check": true,
+  "require_playtest": true,
+  "interaction_mode": "guided",
+  "trend_suggestions_count": 10,
+  "allow_custom_theme": true,
+  "brief_max_questions": 3,
+  "references_required": false,
+  "default_reskin_mode_if_delegated": "light",
+  "asset_source_priority": [
+    "local_verified_asset_library_and_roblox_creator_store_marketplace",
+    "licensed_free_external_3d_assets_if_better",
+    "simple_geometry_or_last_resort_custom_creation"
+  ],
+  "default_template_collection": "initial",
+  "local_templates_only_for_build": true,
+  "require_user_playtest": true,
+  "require_final_version_approval": true,
+  "thumbnail_variants": 5,
+  "thumbnail_reference_pools": {
+    "v1": "local",
+    "v2": "local",
+    "v3": "frrazers",
+    "v4": "frrazers",
+    "v5": "frrazers"
+  },
+  "thumbnail_dataset_root": "library/thumbnail_dataset",
+  "thumbnail_dataset_index": "library/thumbnail_dataset_index.jsonl",
+  "allow_large_dataset_download": false
+}

@@ -1,0 +1,23 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Combinethese2 @xazdevs.rbxm",
+  "revision": "sha256:6236238e858bf67a39596dfd96ec94536e807a77004aa5f7f8cf5d42e3e72187",
+  "files": {
+    "Combinethese2.rbxm": "6236238e858bf67a39596dfd96ec94536e807a77004aa5f7f8cf5d42e3e72187"
+  },
+  "size_bytes": 52439,
+  "format": "rbxm",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0,
+    "declared_classes": 2,
+    "declared_instances": 15
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Combinethese2 @xazdevs.rbxm",
+  "original_display_title": "Combinethese2 @xazdevs"
+}

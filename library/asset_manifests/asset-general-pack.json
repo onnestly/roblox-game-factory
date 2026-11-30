@@ -1,0 +1,23 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "assets @xazdevs.rbxl",
+  "revision": "sha256:c9056b5c401ff275e9bbd8ef44032f542b2fef5f8b05c4815859e88675e2a269",
+  "files": {
+    "Assets.rbxl": "c9056b5c401ff275e9bbd8ef44032f542b2fef5f8b05c4815859e88675e2a269"
+  },
+  "size_bytes": 23774753,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0,
+    "declared_classes": 147,
+    "declared_instances": 189891
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "assets @xazdevs.rbxl",
+  "original_display_title": "assets @xazdevs"
+}

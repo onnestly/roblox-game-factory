@@ -1,0 +1,21 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Build Your Base @xazdevs.rbxl",
+  "revision": "sha256:4f699da6926741b1c2b8045ce8370ee24377b08b7c934ab51fa2feb6284d14f9",
+  "files": {
+    "Build Your Base.rbxl": "4f699da6926741b1c2b8045ce8370ee24377b08b7c934ab51fa2feb6284d14f9"
+  },
+  "size_bytes": 2185991,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Build Your Base @xazdevs.rbxl",
+  "original_display_title": "Build Your Base @xazdevs"
+}

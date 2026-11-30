@@ -1,0 +1,23 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Clicker_Kingdom @xazdevs.rbxl",
+  "revision": "sha256:43f74d1fab925441ec2350cee51574da7130d3a225d654f9df60d67a7e6a949d",
+  "files": {
+    "Clicker Kingdom.rbxl": "43f74d1fab925441ec2350cee51574da7130d3a225d654f9df60d67a7e6a949d"
+  },
+  "size_bytes": 2550426,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0,
+    "declared_classes": 104,
+    "declared_instances": 9798
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Clicker_Kingdom @xazdevs.rbxl",
+  "original_display_title": "Clicker_Kingdom @xazdevs"
+}

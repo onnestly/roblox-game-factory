@@ -1,0 +1,22 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "PETS SIM 99 @xazdevs.rbxl",
+  "revision": "sha256:18d4d308d0630e7d4a4c4c7f6c09acaed8b472b7761c9f844345d9ed1005291c",
+  "files": {
+    "Pets Sim 99.rbxl": "18d4d308d0630e7d4a4c4c7f6c09acaed8b472b7761c9f844345d9ed1005291c"
+  },
+  "size_bytes": 14452143,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "possible_third_party_game_copy",
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "PETS SIM 99 @xazdevs.rbxl",
+  "original_display_title": "PETS SIM 99 @xazdevs"
+}

@@ -1,0 +1,21 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Oldest T Tower Defense.rbxl",
+  "revision": "sha256:32f0ac4938b0afc68b2918e182b9000edc8e09db495a1dfd5ccb8ec56383e494",
+  "files": {
+    "Oldest T Tower Defense.rbxl": "32f0ac4938b0afc68b2918e182b9000edc8e09db495a1dfd5ccb8ec56383e494"
+  },
+  "size_bytes": 2428702,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "related_title_compare_before_selection"
+  ],
+  "original_uploaded_filename": "Oldest T Tower Defense.rbxl",
+  "original_display_title": "Oldest T Tower Defense"
+}

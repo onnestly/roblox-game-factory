@@ -1,0 +1,21 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Farm Tycoon @xazdevs.rbxl",
+  "revision": "sha256:b859a0f1a49cb88856ce0cf970823916069f860abd12414e4cfbd577343efc0a",
+  "files": {
+    "Farm Tycoon.rbxl": "b859a0f1a49cb88856ce0cf970823916069f860abd12414e4cfbd577343efc0a"
+  },
+  "size_bytes": 2318799,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Farm Tycoon @xazdevs.rbxl",
+  "original_display_title": "Farm Tycoon @xazdevs"
+}

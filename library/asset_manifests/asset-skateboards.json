@@ -1,0 +1,23 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "skateboards @xazdevs.rbxm",
+  "revision": "sha256:2375386d4e23ffc971d312cc1e356e05b7f636c347316e5aa9f3728b8181b99b",
+  "files": {
+    "Skateboards.rbxm": "2375386d4e23ffc971d312cc1e356e05b7f636c347316e5aa9f3728b8181b99b"
+  },
+  "size_bytes": 4595,
+  "format": "rbxm",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0,
+    "declared_classes": 3,
+    "declared_instances": 15
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "skateboards @xazdevs.rbxm",
+  "original_display_title": "skateboards @xazdevs"
+}

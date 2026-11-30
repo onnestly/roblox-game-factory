@@ -1,0 +1,29 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Muscle Training Simulator @xazdevs.rbxl",
+  "revision": "sha256:1bee0fd2b0980e99fffbd716df29f3e8885c5c3206dfceae169aac00288d0be7",
+  "files": {
+    "Muscle Training Simulator.rbxl": "1bee0fd2b0980e99fffbd716df29f3e8885c5c3206dfceae169aac00288d0be7"
+  },
+  "size_bytes": 3327507,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0,
+    "declared_classes": 119,
+    "declared_instances": 7415
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "filename_aliases": [
+    "TrainingSimulator @xazdevs.rbxl"
+  ],
+  "original_uploaded_filename": "Muscle Training Simulator @xazdevs.rbxl",
+  "original_display_title": "Muscle Training Simulator @xazdevs",
+  "original_filename_aliases": [
+    "TrainingSimulator @xazdevs.rbxl"
+  ]
+}

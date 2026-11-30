@@ -1,0 +1,21 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "SAVE BRAINROTS FROM BACKROOMS @xazdevs.rbxl",
+  "revision": "sha256:e225cb875cbfedb81483c61bb2255e75a14d5bbacd53dcee37da4c2fca2ea8e9",
+  "files": {
+    "Save Brainrots From Backrooms.rbxl": "e225cb875cbfedb81483c61bb2255e75a14d5bbacd53dcee37da4c2fca2ea8e9"
+  },
+  "size_bytes": 813958,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "SAVE BRAINROTS FROM BACKROOMS @xazdevs.rbxl",
+  "original_display_title": "SAVE BRAINROTS FROM BACKROOMS @xazdevs"
+}

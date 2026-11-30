@@ -1,0 +1,23 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Power Training Simulator @xazdevs.rbxl",
+  "revision": "sha256:048d5e4047de32e92a6f514536603b948665c8fc74123f82b89a5086c56e4176",
+  "files": {
+    "Power Training Simulator.rbxl": "048d5e4047de32e92a6f514536603b948665c8fc74123f82b89a5086c56e4176"
+  },
+  "size_bytes": 2420200,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0,
+    "declared_classes": 121,
+    "declared_instances": 15853
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Power Training Simulator @xazdevs.rbxl",
+  "original_display_title": "Power Training Simulator @xazdevs"
+}

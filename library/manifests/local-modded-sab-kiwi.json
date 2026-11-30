@@ -1,0 +1,24 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "MODDED SAB KIWI @xazdevs.rbxl",
+  "revision": "sha256:fd250e068bacf9ea35d5938310c62da7190a06e7df0874837e99e7973e7556f7",
+  "files": {
+    "Modded SAB Kiwi.rbxl": "fd250e068bacf9ea35d5938310c62da7190a06e7df0874837e99e7973e7556f7"
+  },
+  "size_bytes": 9377615,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0,
+    "declared_classes": 164,
+    "declared_instances": 107017
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified",
+    "possible_third_party_game_copy"
+  ],
+  "original_uploaded_filename": "MODDED SAB KIWI @xazdevs.rbxl",
+  "original_display_title": "MODDED SAB KIWI @xazdevs"
+}

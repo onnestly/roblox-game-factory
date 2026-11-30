@@ -1,0 +1,22 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "BROOKHAVEN @xazdevs.rbxl",
+  "revision": "sha256:011a5e24007a0e8c88e6464193a642e1a4fe01ffc50916c20ee9eb4cc05cb77d",
+  "files": {
+    "Brookhaven.rbxl": "011a5e24007a0e8c88e6464193a642e1a4fe01ffc50916c20ee9eb4cc05cb77d"
+  },
+  "size_bytes": 6278816,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "possible_third_party_game_copy",
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "BROOKHAVEN @xazdevs.rbxl",
+  "original_display_title": "BROOKHAVEN @xazdevs"
+}

@@ -1,0 +1,22 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "ANIMAL HOSPITAL @xazdevs.rbxlx",
+  "revision": "sha256:ae9a442f7df09d65e1293309c74c703eb5e2892aefd058f52183460e3ac05fc1",
+  "files": {
+    "Animal Hospital.rbxlx": "ae9a442f7df09d65e1293309c74c703eb5e2892aefd058f52183460e3ac05fc1"
+  },
+  "size_bytes": 36049968,
+  "format": "rbxlx",
+  "format_check": "xml_well_formed",
+  "format_details": {
+    "xml_root": "roblox",
+    "item_count": 14228
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "ANIMAL HOSPITAL @xazdevs.rbxlx",
+  "original_display_title": "ANIMAL HOSPITAL @xazdevs"
+}

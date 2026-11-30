@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "url": "https://devforum.roblox.com/t/3-free-open-source-fully-functional-games/2768554",
+      "note": "Author-posted games; extract exact attachment and license first."
+    },
+    {
+      "url": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+      "note": "35 author-posted projects; check which remain available and their terms."
+    },
+    {
+      "url": "https://github.com/Roblox/Old-Open-Source-Levels",
+      "note": "Archived collection with MIT claim; verify individual file paths and provenance."
+    },
+    {
+      "url": "https://github.com/cybuds/Roblox-Uncopylocked-Games",
+      "note": "Discovery only; no automatic ingestion without original rights evidence."
+    },
+    {
+      "url": "https://github.com/works813/Uncopylocked-rblx-games",
+      "note": "Discovery only; no automatic ingestion without original rights evidence."
+    }
+  ]
+}

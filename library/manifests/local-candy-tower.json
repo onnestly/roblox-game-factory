@@ -1,0 +1,21 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Candy Tower @xazdevs.rbxl",
+  "revision": "sha256:a3c5f8fa274f0e623831f2bfac33c7d670fdb58b850944d2d96de009a714d268",
+  "files": {
+    "Candy Tower.rbxl": "a3c5f8fa274f0e623831f2bfac33c7d670fdb58b850944d2d96de009a714d268"
+  },
+  "size_bytes": 478109,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Candy Tower @xazdevs.rbxl",
+  "original_display_title": "Candy Tower @xazdevs"
+}

@@ -1,0 +1,16 @@
+{
+  "count": 25,
+  "asset_count": 4,
+  "total_local_unique": 29,
+  "uploaded_filenames": 31,
+  "duplicate_alias_count": 1,
+  "bytes": 163557774,
+  "unique_hashes": 29,
+  "binary_count": 29,
+  "xml_count": 0,
+  "studio_tested": 0,
+  "rights_confirmed": 0,
+  "catalog_total": 74,
+  "note": "Header and checksum only; no gameplay or asset content validation.",
+  "excluded_alternate_count": 1
+}

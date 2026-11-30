@@ -1,0 +1,22 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Arcade Basketball Decompile @xazdevs.rbxl",
+  "revision": "sha256:3346ff18afd99e4db5d6df72ec2152700d8d9debba633dce3069587c4f0609a8",
+  "files": {
+    "Arcade Basketball.rbxl": "3346ff18afd99e4db5d6df72ec2152700d8d9debba633dce3069587c4f0609a8"
+  },
+  "size_bytes": 5045736,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "explicit_decompile_label",
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Arcade Basketball Decompile @xazdevs.rbxl",
+  "original_display_title": "Arcade Basketball Decompile @xazdevs"
+}

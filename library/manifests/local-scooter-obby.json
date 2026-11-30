@@ -1,0 +1,21 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "ScooterObby @xazdevs.rbxl",
+  "revision": "sha256:42180975dcf82b22dc4bb849f14470fa93e86ca8eda06582543c6f9eebfe46ca",
+  "files": {
+    "Scooter Obby.rbxl": "42180975dcf82b22dc4bb849f14470fa93e86ca8eda06582543c6f9eebfe46ca"
+  },
+  "size_bytes": 1577998,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "ScooterObby @xazdevs.rbxl",
+  "original_display_title": "ScooterObby @xazdevs"
+}

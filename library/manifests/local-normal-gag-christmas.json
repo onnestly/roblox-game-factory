@@ -1,0 +1,24 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "NormalGagChristmas @xazdevs.rbxl",
+  "revision": "sha256:201d8982b3599fe8e76e44ed9d08a4d708d98f6a0a12b016771d2f80f621b8c9",
+  "files": {
+    "Normal Gag Christmas.rbxl": "201d8982b3599fe8e76e44ed9d08a4d708d98f6a0a12b016771d2f80f621b8c9"
+  },
+  "size_bytes": 5496162,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0,
+    "declared_classes": 172,
+    "declared_instances": 110392
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified",
+    "possible_third_party_game_copy"
+  ],
+  "original_uploaded_filename": "NormalGagChristmas @xazdevs.rbxl",
+  "original_display_title": "NormalGagChristmas @xazdevs"
+}

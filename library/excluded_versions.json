@@ -1,0 +1,64 @@
+[
+  {
+    "excluded_id": "local-oldest-tower-defense-decompile",
+    "canonical_id": "local-oldest-tower-defense",
+    "reason": "Prefer the ordinary version over the explicitly decompiled alternate. Not a byte-identical duplicate.",
+    "record": {
+      "id": "local-oldest-tower-defense-decompile",
+      "title": "Oldest T Tower Defense (Decompiled)",
+      "source_type": "user_upload",
+      "source_url": null,
+      "source_path": "Oldest T Tower Defense (Decompiled).rbxl",
+      "source_revision": "sha256:9571dcf8ff65157b362b0b689dc31e01b9b28b497d7d296a680d5c4f7d9e5cf6",
+      "local_path": "library/sources/local-oldest-tower-defense-decompile/Oldest T Tower Defense (Decompiled).rbxl",
+      "sha256": "9571dcf8ff65157b362b0b689dc31e01b9b28b497d7d296a680d5c4f7d9e5cf6",
+      "size_bytes": 455935,
+      "kind": "rbxl",
+      "file_format": "rbxl",
+      "format_check": "binary_magic_valid",
+      "source_author": null,
+      "license_claim": null,
+      "rights_status": "review_required",
+      "redistribution_status": "review_required",
+      "rights_note": "User-supplied place; original creator, license, third-party assets and commercial/redistribution rights not established. Filename labels do not prove ownership or permission. Keep local; no derivative production or release before rights review.",
+      "provenance_flags": [
+        "explicit_decompile_label",
+        "filename_handle_unverified",
+        "related_title_compare_before_selection"
+      ],
+      "genre": "tower_defense",
+      "gameplay": null,
+      "priority": 3,
+      "genre_verified": false,
+      "source_listing_verified": true,
+      "download_status": "local_imported_unreviewed",
+      "audit_status": "not_started",
+      "qa_status": "not_started",
+      "release_eligible": false,
+      "collection": "initial"
+    },
+    "manifest": {
+      "source_type": "user_upload",
+      "source_url": null,
+      "source_path": "Oldest T Tower Defense Decompile @xazdevs.rbxl",
+      "revision": "sha256:9571dcf8ff65157b362b0b689dc31e01b9b28b497d7d296a680d5c4f7d9e5cf6",
+      "files": {
+        "Oldest T Tower Defense (Decompiled).rbxl": "9571dcf8ff65157b362b0b689dc31e01b9b28b497d7d296a680d5c4f7d9e5cf6"
+      },
+      "size_bytes": 455935,
+      "format": "rbxl",
+      "format_check": "binary_magic_valid",
+      "format_details": {
+        "header_version": 0
+      },
+      "rights_status": "review_required",
+      "provenance_flags": [
+        "explicit_decompile_label",
+        "filename_handle_unverified",
+        "related_title_compare_before_selection"
+      ],
+      "original_uploaded_filename": "Oldest T Tower Defense Decompile @xazdevs.rbxl",
+      "original_display_title": "Oldest T Tower Defense Decompile @xazdevs"
+    }
+  }
+]

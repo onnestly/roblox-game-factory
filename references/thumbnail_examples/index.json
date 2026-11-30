@@ -1,0 +1,142 @@
+[
+  {
+    "id": "glitch-emblem",
+    "file": "references/thumbnail_examples/glitch-emblem.png",
+    "composition": "hero_closeup",
+    "sha256": "724a356af9d5de75c9a194baefbd4200fe957318df161fa460733e1a4dacf705",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "swing-obby",
+    "file": "references/thumbnail_examples/swing-obby.png",
+    "composition": "action_freeze",
+    "sha256": "a30f29b7f39f812f1c2772315e90a3f1493914b74b0e40fc3aaff274fc6457e6",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "noob-pro",
+    "file": "references/thumbnail_examples/noob-pro.png",
+    "composition": "progression_compare",
+    "sha256": "0487ee1e1876d53b3521831c40c437fccd729729963b3b32ae75512dc4007ada",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "backrooms-rescue",
+    "file": "references/thumbnail_examples/backrooms-rescue.png",
+    "composition": "action_freeze",
+    "sha256": "d8b518f6d88d28ef640db9f8b7663bde678d6f1bcc8ffed7adb70768c8c8a50a",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "training-levels",
+    "file": "references/thumbnail_examples/training-levels.png",
+    "composition": "progression_compare",
+    "sha256": "413aebf05f406c6e56601130ab3482c4fdf3dcb5d885b3091022b26372001be2",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "scooter-ramp",
+    "file": "references/thumbnail_examples/scooter-ramp.png",
+    "composition": "challenge_route",
+    "sha256": "67f8509af101d6b4d45ce8e826df8e3ef8943053e2b67f4334c0096a5174f517",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "secret-slime",
+    "file": "references/thumbnail_examples/secret-slime.png",
+    "composition": "rarity_reveal",
+    "sha256": "0b49e666d00247e0abe470c50978bef5f083ddc9b2596b8033b0ce3f87a4aec9",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "lucky-kick",
+    "file": "references/thumbnail_examples/lucky-kick.png",
+    "composition": "action_freeze",
+    "sha256": "794ca438dc20834f6fff134cd362e308e38e5fa7bb57f926805b22c5ab67a67c",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "farm-tycoon",
+    "file": "references/thumbnail_examples/farm-tycoon.png",
+    "composition": "world_showcase",
+    "sha256": "244ebcdb46374bc97598f9181d1ef74131b7e1a829a690b8b289e1b52406f861",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "basketball",
+    "file": "references/thumbnail_examples/basketball.png",
+    "composition": "action_freeze",
+    "sha256": "c7df51069f51db00472ad294544bc014d8534962cf48d9f10d41b2149dc0f2c2",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "tower-army",
+    "file": "references/thumbnail_examples/tower-army.png",
+    "composition": "quantity_compare",
+    "sha256": "2605795325fe5fac88eafa857fe0d741adaa39148cd62eefafaa01eac3b3fd2a",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "night-horror",
+    "file": "references/thumbnail_examples/night-horror.png",
+    "composition": "suspense_scene",
+    "sha256": "d71c8770ae02822e69a7ec00357534e783ea0e557fbfe691af0258d33e7adecd",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "slap-battles",
+    "file": "references/thumbnail_examples/slap-battles.png",
+    "composition": "action_ensemble",
+    "sha256": "c0c89d0e1429b88a0f2fd1f3f23d8aed489da858c6f97315c0a24cfde7f1ce1f",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "income-compare",
+    "file": "references/thumbnail_examples/income-compare.png",
+    "composition": "progression_compare",
+    "sha256": "1ad53b1fc44992be30ce0a62768006f2c8f2c63ea3c84c4700cc0f88c374788c",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "surrounded-defense",
+    "file": "references/thumbnail_examples/surrounded-defense.png",
+    "composition": "horde_scene",
+    "sha256": "82acbcb47f23b7b9a092ff99cfbe287ce98f01909c79906aaf7c96226c8f65a5",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "brookhaven-window",
+    "file": "references/thumbnail_examples/brookhaven-window.png",
+    "composition": "world_showcase",
+    "sha256": "fe7d4540446a13ee1fefd0dce89389adee38dbec4dea6382497e79bf0a64d9e9",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "boxing-training",
+    "file": "references/thumbnail_examples/boxing-training.png",
+    "composition": "action_freeze",
+    "sha256": "1636aea85c6b8d8c3bfcb8cd88ef8aba988693e38c99af38fcf09225832c9825",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "rare-egg",
+    "file": "references/thumbnail_examples/rare-egg.png",
+    "composition": "rarity_reveal",
+    "sha256": "9928a15c339ae9ca6a95a44b552c7429ef94543b3c926e7364efde76a8d63efc",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "giant-crop",
+    "file": "references/thumbnail_examples/giant-crop.png",
+    "composition": "scale_showcase",
+    "sha256": "ee97eec42aad259ab5fc4723e271e5503444b2cc2b57ec812ebe4bcdf9b97bf5",
+    "usage": "private visual reference only; not a publishable asset"
+  },
+  {
+    "id": "animal-hospital",
+    "file": "references/thumbnail_examples/animal-hospital.png",
+    "composition": "story_scene",
+    "sha256": "60b1531927485ffa118e2b5a359f27e0b7167242a86d63e75b50367c68a0e272",
+    "usage": "private visual reference only; not a publishable asset"
+  }
+]

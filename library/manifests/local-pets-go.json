@@ -1,0 +1,22 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "PETS GO @xazdevs.rbxl",
+  "revision": "sha256:f6e8dba5693484994f834b6cabf05ac62f6574790623a17f5e8ded3f437a9280",
+  "files": {
+    "Pets GO.rbxl": "f6e8dba5693484994f834b6cabf05ac62f6574790623a17f5e8ded3f437a9280"
+  },
+  "size_bytes": 17930611,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "possible_third_party_game_copy",
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "PETS GO @xazdevs.rbxl",
+  "original_display_title": "PETS GO @xazdevs"
+}

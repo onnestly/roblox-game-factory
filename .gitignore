@@ -1,0 +1,19 @@
+# Original binaries are local unless redistribution rights are independently confirmed.
+library/sources/*
+!library/sources/.gitkeep
+runs/
+__pycache__/
+*.tmp
+.env
+*.key
+
+library/asset_sources/*
+!library/asset_sources/.gitkeep
+
+# Third-party reference images: local inspiration only
+references/thumbnail_examples/*.png
+
+# Large private research dataset and local indexes
+library/thumbnail_dataset/
+library/thumbnail_dataset_index.jsonl
+*.zip

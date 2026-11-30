@@ -1,0 +1,24 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "steal an egg decomp a little 2 newest.rbxl",
+  "revision": "sha256:0cf6b3ac837f82eb91dcf19c67cd9ce4c6f016bdb0bd377f6505716b0827ac3f",
+  "files": {
+    "Steal an Egg.rbxl": "0cf6b3ac837f82eb91dcf19c67cd9ce4c6f016bdb0bd377f6505716b0827ac3f"
+  },
+  "size_bytes": 2525762,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0,
+    "declared_classes": 124,
+    "declared_instances": 138795
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "explicit_decompile_label",
+    "possible_third_party_game_copy"
+  ],
+  "original_uploaded_filename": "steal an egg decomp a little 2 newest.rbxl",
+  "original_display_title": "steal an egg decomp a little 2 newest"
+}

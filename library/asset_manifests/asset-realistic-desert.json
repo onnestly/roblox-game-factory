@@ -1,0 +1,23 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Realistic Desert Assets @xazdevs.rbxl",
+  "revision": "sha256:b59c5f613de4f19df35a80da355a1f2f5ac8d75f9a5163551099338b982c15a0",
+  "files": {
+    "Realistic Desert Assets.rbxl": "b59c5f613de4f19df35a80da355a1f2f5ac8d75f9a5163551099338b982c15a0"
+  },
+  "size_bytes": 1628711,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0,
+    "declared_classes": 100,
+    "declared_instances": 942
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Realistic Desert Assets @xazdevs.rbxl",
+  "original_display_title": "Realistic Desert Assets @xazdevs"
+}

@@ -1,0 +1,21 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "Brainrot Royale @xazdevs.rbxl",
+  "revision": "sha256:69862576d15cc40b79c8c4ef604bd2a769f2ce31af462fa105977d435eec35ed",
+  "files": {
+    "Brainrot Royale.rbxl": "69862576d15cc40b79c8c4ef604bd2a769f2ce31af462fa105977d435eec35ed"
+  },
+  "size_bytes": 3032228,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "filename_handle_unverified"
+  ],
+  "original_uploaded_filename": "Brainrot Royale @xazdevs.rbxl",
+  "original_display_title": "Brainrot Royale @xazdevs"
+}

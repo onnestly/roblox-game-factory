@@ -1,0 +1,21 @@
+{
+  "source_type": "user_upload",
+  "source_url": null,
+  "source_path": "pls donate but inf rbx (paid file).rbxl",
+  "revision": "sha256:648179a10de16390bb2393b78b8d6b753cb50e505e051c699fba5a3f805f20da",
+  "files": {
+    "PLS Donate But Infinite RBX.rbxl": "648179a10de16390bb2393b78b8d6b753cb50e505e051c699fba5a3f805f20da"
+  },
+  "size_bytes": 7688321,
+  "format": "rbxl",
+  "format_check": "binary_magic_valid",
+  "format_details": {
+    "header_version": 0
+  },
+  "rights_status": "review_required",
+  "provenance_flags": [
+    "paid_file_label"
+  ],
+  "original_uploaded_filename": "pls donate but inf rbx (paid file).rbxl",
+  "original_display_title": "pls donate but inf rbx (paid file)"
+}

@@ -1,0 +1,274 @@
+{
+  "github": "https://github.com/JonahPWR/Open-Source-Roblox-Games",
+  "devforum": "https://devforum.roblox.com/t/mass-uncopylocked-35-free-games-and-projects/2880269",
+  "devforum_heading_claim": 35,
+  "devforum_visible_entries": 37,
+  "devforum_inventory": [
+    {
+      "title": "Las Vegas at home",
+      "template_id": "jonahpwr-public-lvah",
+      "attachment_name": "Public LvaH.rbxl",
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Flintlocks",
+      "template_id": "gamerkreep-flintlocks",
+      "attachment_name": null,
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Camden at home",
+      "template_id": "jonahpwr-camden-at-home",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Naval warfare at home",
+      "template_id": "jonahpwr-naval-warfare-at-home",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Waterloo at home",
+      "template_id": "jonahpwr-waterloo-at-home",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "[PI] Training Facility",
+      "template_id": "jonahpwr-training-facility",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Noob Defense",
+      "template_id": "jonahpwr-noob-defense",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Robbing Simulator",
+      "template_id": "jonahpwr-robbing-simulator",
+      "attachment_name": "Robbing Simulator.rbxl",
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Roblox Feud",
+      "template_id": "gamerkreep-roblox-feud",
+      "attachment_name": null,
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "[SCPF] Site 103",
+      "template_id": "jonahpwr-site-103",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Vehicle Testing",
+      "template_id": "jonahpwr-vehicle-testing",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "When Day Breaks",
+      "template_id": "jonahpwr-when-day-breaks",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Trenches at home",
+      "template_id": "jonahpwr-trenches-at-home",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Linhaven",
+      "template_id": "jonahpwr-linhaven",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Siege Wars",
+      "template_id": "jonahpwr-siege-wars",
+      "attachment_name": "Siege Wars.rbxl",
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Battlegrounds",
+      "template_id": "jonahpwr-wolf-battlegrounds",
+      "attachment_name": "[WOLF] Battlegrounds.rbxl",
+      "same_title_candidate": true,
+      "download_status": "not_downloaded",
+      "original_source_title": "[WOLF] Battlegrounds"
+    },
+    {
+      "title": "Base to be named",
+      "template_id": "jonahpwr-wolf-base-to-be-named",
+      "attachment_name": "[WOLF] Base to be named.rbxl",
+      "same_title_candidate": true,
+      "download_status": "not_downloaded",
+      "original_source_title": "[WOLF] Base to be named"
+    },
+    {
+      "title": "WOLF DEN",
+      "template_id": "jonahpwr-wolf-den",
+      "attachment_name": "[WOLF] DEN.rbxl",
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Fort Tons: Operation Overseer",
+      "template_id": "gamerkreep-wolf-fort-tons-operation-overseer",
+      "attachment_name": "[WOLF] Fort Tons Operation Overseer.rbxl",
+      "same_title_candidate": false,
+      "download_status": "not_downloaded",
+      "original_source_title": "[WOLF] Fort Tons: Operation Overseer"
+    },
+    {
+      "title": "[PI] Qualification Course",
+      "template_id": "jonahpwr-qualification-course",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "[PI] Fort Creek",
+      "template_id": "jonahpwr-fort-creek",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "[PI] Fort Celestial",
+      "template_id": "jonahpwr-fort-celestial",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Clickity Click",
+      "template_id": "jonahpwr-clickity-click",
+      "attachment_name": null,
+      "same_title_candidate": true,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Obby Kit Demonstration",
+      "template_id": "gamerkreep-obby-kit-demonstration",
+      "attachment_name": null,
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "CHESS & CHECKERS",
+      "template_id": "gamerkreep-chess-checkers",
+      "attachment_name": "CHESS & CHECKERS.rbxl",
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Horror Project",
+      "template_id": "gamerkreep-horror-project",
+      "attachment_name": "Horror Project.rbxl",
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Practice Driving Simulator",
+      "template_id": "gamerkreep-before-beta-practice-driving-simulator",
+      "attachment_name": "[BEFORE BETA] Practice Driving Simulator.rbxl",
+      "same_title_candidate": false,
+      "download_status": "not_downloaded",
+      "original_source_title": "[BEFORE BETA] Practice Driving Simulator"
+    },
+    {
+      "title": "Club WOLF",
+      "template_id": "gamerkreep-wolf-club-wolf",
+      "attachment_name": "[WOLF] Club WOLF.rbxl",
+      "same_title_candidate": false,
+      "download_status": "not_downloaded",
+      "original_source_title": "[WOLF] Club WOLF"
+    },
+    {
+      "title": "CONTRAST: Hardest Obby On Roblox",
+      "template_id": "gamerkreep-contrast-hardest-obby-on-roblox",
+      "attachment_name": null,
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "RCL: Basic Aim & Shooting Training",
+      "template_id": "gamerkreep-rcl-basic-aim-shooting-training",
+      "attachment_name": "RCL-Basic-Aim-Shooting-Training.rbxl",
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "D-Day (Omaha Beach)",
+      "template_id": "gamerkreep-d-day-omaha-beach-beta",
+      "attachment_name": "D-Day (Omaha Beach) ᴼᴿᴵᴳᴵᴻᴬᴸ [BETA].rbxl",
+      "same_title_candidate": false,
+      "download_status": "not_downloaded",
+      "original_source_title": "D-Day (Omaha Beach) ᴼᴿᴵᴳᴵᴻᴬᴸ [BETA]"
+    },
+    {
+      "title": "Kings Landing",
+      "template_id": "gamerkreep-kings-landing",
+      "attachment_name": null,
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Experimental Truck",
+      "template_id": "gamerkreep-experimental-truck",
+      "attachment_name": null,
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "The Rising Apocalypse",
+      "template_id": "gamerkreep-the-rising-apocalypse",
+      "attachment_name": "The Rising Apocalypse.rbxl",
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Accessory System Showcase",
+      "template_id": "gamerkreep-accessory-system-showcase",
+      "attachment_name": null,
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Showcase",
+      "template_id": "gamerkreep-showcase",
+      "attachment_name": null,
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    },
+    {
+      "title": "Trucking Mania!",
+      "template_id": "gamerkreep-trucking-mania",
+      "attachment_name": null,
+      "same_title_candidate": false,
+      "download_status": "not_downloaded"
+    }
+  ],
+  "note": "Title matches are provisional; only SHA-256 confirms exact duplication. Forum count may change. Missing files not usable."
+}
